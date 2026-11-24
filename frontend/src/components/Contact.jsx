@@ -2,7 +2,7 @@
 import { useState } from 'react';
 import './Contact.css';
 
-const API_URL = 'https://backend-delta-tan-11.vercel.app';
+const API_URL = '/api';
 
 function Contact() {
 
